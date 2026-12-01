@@ -58,6 +58,11 @@ These scripts use a **Fluke 8846A** as the reference and encode its quirks
 primary + secondary values). A different SCPI DMM can be substituted with small
 edits to the `DmmSocket` / `Dmm` class in each script.
 
+## Contributing
+
+Issues and pull requests are welcome — this repo is where these tools are
+developed. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## License and credits
 
 - **Code:** MIT (`LICENSES/MIT.txt`).
