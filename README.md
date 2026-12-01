@@ -24,7 +24,9 @@ Three small, dependency-free scripts:
 - **Python 3 — standard library only. Nothing to `pip install`.**
   (Developed on Python 3.12.)
 - **LAN access** to the instruments on their SCPI ports:
-  - Rigol DP832/DP832A — raw SCPI socket, TCP **5555**.
+  - Rigol DP832A (or a DP832 with LAN) — raw SCPI socket, TCP **5555**.
+    **LAN only;** a base DP832 with just USB-B is not yet supported (would need a
+    USB-TMC backend).
   - Reference DMM — a **Fluke 8846A** on raw SCPI socket TCP **3490** by
     default, with LAN set as its active remote interface.
 - The instruments configured for LAN SCPI (see the guide).

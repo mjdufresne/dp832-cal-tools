@@ -10,8 +10,9 @@ your instruments' addresses.
 
 ## Prerequisites
 
-- A **Rigol DP832 or DP832A with a LAN interface** and reasonably recent
-  firmware. Both models are supported.
+- A **Rigol DP832A, or any DP832 with a LAN interface**, and reasonably recent
+  firmware. The tools use **LAN SCPI only** — a base DP832 with just the USB-B
+  port is **not yet supported or tested** (it would need a USB-TMC backend).
 - The DP832 reachable on its **raw SCPI socket, TCP 5555**.
 - A **reference DMM better than the supply you are calibrating.** These scripts
   target a **Fluke 8846A**, and its own calibration must be current for the
