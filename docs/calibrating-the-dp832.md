@@ -10,10 +10,8 @@ your instruments' addresses.
 
 ## Prerequisites
 
-- A **DP832 in DP832A mode with a LAN interface** and reasonably recent
-  firmware. (The base DP832 can be model-unlocked to DP832A and updated; that
-  procedure is documented on the EEVblog "Rigol DP832 - Firmware list and bugs"
-  thread and is out of scope here.)
+- A **Rigol DP832 or DP832A with a LAN interface** and reasonably recent
+  firmware. Both models are supported.
 - The DP832 reachable on its **raw SCPI socket, TCP 5555**.
 - A **reference DMM better than the supply you are calibrating.** These scripts
   target a **Fluke 8846A**, and its own calibration must be current for the

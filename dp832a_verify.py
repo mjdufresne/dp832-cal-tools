@@ -12,7 +12,7 @@ the (unverified) fine readback resolution is trustworthy.
 
 SAFETY / SCOPE
   * This is a VERIFICATION tool, not a calibration tool. It NEVER writes
-    calibration constants and never sends :CALibration / :PROJect / :SYSTem
+    calibration constants and never sends calibration, model, or system
     writes. It only sets output voltage + current limit, turns the output on
     and off, and reads measurements. Compare with github.com/stupid-beard/
     dp832cal, which is a DESTRUCTIVE full-calibration script.

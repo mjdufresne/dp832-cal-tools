@@ -1,5 +1,8 @@
 # dp832-cal-tools
 
+[![checks](https://github.com/mjdufresne/dp832-cal-tools/actions/workflows/checks.yml/badge.svg)](https://github.com/mjdufresne/dp832-cal-tools/actions/workflows/checks.yml)
+[![REUSE status](https://api.reuse.software/badge/github.com/mjdufresne/dp832-cal-tools)](https://api.reuse.software/info/github.com/mjdufresne/dp832-cal-tools)
+
 Stdlib-only Python tools to **verify and calibrate** a Rigol DP832 / DP832A
 bench power supply against a reference DMM over LAN SCPI.
 
