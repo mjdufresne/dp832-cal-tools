@@ -1,0 +1,14 @@
+version = 1
+
+# Python tools, CI config, and dotfiles: MIT.
+# (The scripts also carry their own SPDX headers, which take precedence.)
+[[annotations]]
+path = ["**.py", ".github/**", ".gitignore", "REUSE.toml"]
+SPDX-FileCopyrightText = "2026 Michael DuFresne"
+SPDX-License-Identifier = "MIT"
+
+# Documentation: CC-BY-SA-4.0.
+[[annotations]]
+path = ["**.md"]
+SPDX-FileCopyrightText = "2026 Michael DuFresne"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
