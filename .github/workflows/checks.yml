@@ -1,7 +1,8 @@
 # Standard checks: this file is byte-identical in every mjdufresne repo.
 # Edit it once, copy it everywhere. Repo-specific jobs live in repo-checks.yml.
 # Each job looks for its file type and passes with a note when there is none,
-# so the same four required checks work in every repo.
+# so the same four required checks work in every repo. lychee also reads an
+# optional lychee.toml at the repo root (e.g. to skip vendored code).
 name: checks
 
 on:
@@ -72,3 +73,4 @@ jobs:
         with:
           args: --offline --include-fragments --no-progress './**/*.md'
           fail: true
+          failIfEmpty: false  # docs with no links at all are fine
