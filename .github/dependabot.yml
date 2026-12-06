@@ -1,6 +1,7 @@
+# Standard Dependabot config (same base in every mjdufresne repo):
+# GitHub Actions weekly, grouped into one PR. Extra ecosystems below.
 version: 2
 updates:
-  # Keep the pinned GitHub Actions (checkout, gitleaks) current.
   - package-ecosystem: github-actions
     directory: /
     schedule:
